@@ -7,7 +7,7 @@ satisfaction, admissions and department referrals, so hospital management can
 spot delays and plan resources.
 
 ## Dashboard Preview
-![Dashboard Preview](Final Dashboard of Hospital emergency roon.png)
+![Dashboard Preview](Final Dashboard of Hospital emergency room.png)
 
 ## Objectives
 - Monitor patient volume month by month
