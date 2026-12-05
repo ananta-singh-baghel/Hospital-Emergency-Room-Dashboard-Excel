@@ -7,7 +7,7 @@ satisfaction, admissions and department referrals, so hospital management can
 spot delays and plan resources.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard-preview.jpg)
+![Dashboard Preview](hospital-dashboard-preview.png)
 
 ## Objectives
 - Monitor patient volume month by month
