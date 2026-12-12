@@ -69,4 +69,5 @@ Project learned and built following the tutorial by Satish Davle.
 
 ## Author
 Ananta Singh Baghel
+
 LinkedIn: [ https://lnkd.in/p/dRt2k7Gr ]
